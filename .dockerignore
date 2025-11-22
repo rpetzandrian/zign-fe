@@ -1,0 +1,9 @@
+# Abaikan file environment lokal
+.env
+
+# Abaikan folder git
+.git
+
+# Abaikan file biner (jika Anda build secara lokal)
+server
+*.exe
